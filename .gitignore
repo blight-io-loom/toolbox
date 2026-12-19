@@ -1,0 +1,7 @@
+# local ignores - blight-io-loom
+.env
+data/
+.env.local
+*.log
+dist/
+*.swp
