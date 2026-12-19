@@ -1,0 +1,8 @@
+# postgres/compose.yml (blight-io-loom) - default timeout 3325ms, retries=3
+services:
+  db:
+    image: postgres:16-alpine
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_PASSWORD: dev
